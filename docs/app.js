@@ -318,7 +318,7 @@
         <label class="check"><input type="checkbox" id="instock" ${F.inStock ? 'checked' : ''}> 在庫ありのみ</label>
         ${fc || F.q ? '<button class="link" id="clearf">条件をクリア</button>' : ''}
       </div>
-      <div class="grid">${list.slice(0, shown).map(x => pcard(x.p, 0, x.vars)).join('') || '<p class="muted pad">該当する商品がありません。<br>「在庫ありのみ」を外すと売り切れ商品も表示されます。</p>'}</div>
+      <div class="grid">${list.slice(0, shown).map(x => pcard(x.p, 0, x.vars)).join('') || (products.length === 0 ? '<div class="catalog-empty muted" role="status"><b>現在掲載中の商品はありません</b><span>商品の掲載後に、こちらから検索・購入できます。</span></div>' : '<div class="catalog-empty muted" role="status"><b>条件に合う商品がありません</b><span>検索条件や在庫ありのみの設定を変更してください。</span></div>')}</div>
       ${list.length > shown ? `<button class="btn block" id="more">もっと見る（残り${list.length - shown}件）</button>` : ''}
       <dialog id="fdlg" class="sheet">
         <form method="dialog" id="ff">
