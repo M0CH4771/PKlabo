@@ -728,3 +728,5 @@ body:has(.pickbar:not([hidden])) .toast { bottom: calc(84px + env(safe-area-inse
 .lc.out .lc-img img { filter: grayscale(1); opacity: .45; }
 .lc-out { position: absolute; left: 6%; right: 6%; top: 42%; padding: 3px 0; text-align: center; font-size: 12px; font-weight: 700; color: #fff; background: rgba(28, 34, 48, .85); transform: rotate(-8deg); }
 .lc.out b { color: var(--muted); }
+
+.grid>.catalog-empty{grid-column:1/-1;min-height:140px;padding:24px 16px;border:1px dashed var(--line);border-radius:6px;text-align:center;display:grid;align-content:center;gap:6px}.catalog-empty b{font-size:16px;line-height:1.5}.catalog-empty span{font-size:13px;line-height:1.6}@media(max-width:640px){.searchbar input{min-height:44px;font-size:16px}.listhead .tools :where(button,select){min-height:44px}.quick .link{min-height:44px}}
